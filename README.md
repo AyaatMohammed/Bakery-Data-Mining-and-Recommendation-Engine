@@ -17,7 +17,7 @@ The project is structured into three main phases:
 2.  **Customer & Product Modeling:** Diving deep into customer behavior and product relationships using machine learning.
 3.  **Simulation & Prediction:** Building and deploying a functional recommendation engine to provide real-time, personalized suggestions.
 
----
+-----
 
 ## 💡 Results & Key Insights
 
